@@ -11,3 +11,7 @@ The current list of different block types planned:
 * platinum? 
 * silver 
 * gold 
+*acid (liquid) 
+*ammonia (liquid, used as a source of life)
+*lava 
+ 
