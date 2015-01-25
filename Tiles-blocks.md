@@ -1,9 +1,11 @@
 Tile meshing will be used (TBD) 
 
-The current list of different block types planned:
+The current list of different block types planned(none of this is final):
 
 * dirt 
 * stone
+* coal
+* iron
 * uranium 
 * diamond
 * lead? 
