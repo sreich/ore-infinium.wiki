@@ -23,3 +23,7 @@ Issues to think about:
 Note that generators etc are indeed in the physical space. Just wires, (some) switches are in the overlay. 
 
 *subtract some resistance value. Simply add up how long the points connected between devices are, making longer distance much less profitable. 
+
+### Wireless Power
+* Wireless power is available as an upgrade
+* Can be beamed from generators to devices through substations and satellites.
