@@ -1,5 +1,5 @@
 ##Biomes
-Confirmed biomes:
+Confirmed(mostly) biomes:
 
 * Forest
 * Desert
