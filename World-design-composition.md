@@ -11,5 +11,6 @@ TBD?:
 * Grasslands/Savannah
 * Caves
 
+(are these properties or separate biomes?)
 ## generation properties
 * Tepuis (basically the same as grass areas, but flat and steep mountains) https://www.google.co.nz/search?q=tepuis
