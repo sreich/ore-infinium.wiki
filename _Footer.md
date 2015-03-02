@@ -1,1 +1,0 @@
-see https://github.com/sreich/ore-infinium/wiki/Tiles-blocks
