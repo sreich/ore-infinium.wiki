@@ -8,7 +8,7 @@ List of the core art assets needed.
 * Air Generator
 * Torch
 
-### Tilesets
+### Tilesets see https://github.com/sreich/ore-infinium/wiki/Tiles-blocks
 * Dirt
 * Rock
 * Ore
