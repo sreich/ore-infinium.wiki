@@ -8,7 +8,6 @@ The current list of different block types planned(none of this is final):
 * iron
 * uranium 
 * diamond
-* lead? 
 * copper 
 * platinum? 
 * silver 
